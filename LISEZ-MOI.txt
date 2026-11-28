@@ -1,0 +1,29 @@
+MODIFIER CURSEUR ROBLOX - POPUP STYLÉ
+=====================================
+
+Fichiers :
+- MODIFIER CURSEUR ROBLOX.exe : l'outil avec le même popup que PseudoRetrac.
+  Version corrigée : utilise les vrais curseurs du dossier dark. C'est le seul EXE du dossier.
+- MODIFIER CURSEUR ROBLOX.cs : source C#.
+
+IMPORTANT
+---------
+Ça ne modifie PAS le curseur de Windows.
+Ça remplace seulement les fichiers de curseur dans Roblox :
+  %LOCALAPPDATA%\Roblox\Versions\<version>\content\textures\...
+
+Avant modification, une sauvegarde est créée dans :
+  Mes documents\RobloxCursorBackup\<version>\
+
+Utilisation :
+1. Lance MODIFIER CURSEUR ROBLOX.exe.
+2. Clique sur Appliquer.
+3. Si Roblox est ouvert, réponds Oui pour le fermer, installer les curseurs puis le relancer.
+
+Si le message « accès refusé » apparaît :
+- ferme Roblox complètement dans le Gestionnaire des tâches ;
+- relance l'outil ;
+- si ça continue, clic droit sur l'EXE > Exécuter en tant qu'administrateur.
+
+Le popup affiche les versions modifiées. Aucun token, compte ou chemin
+utilisateur n'est codé en dur. Je n'ai pas lancé l'EXE sur ce PC.
