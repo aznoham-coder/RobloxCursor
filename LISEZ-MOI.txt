@@ -5,6 +5,8 @@ Fichiers :
 - MODIFIER CURSEUR ROBLOX.exe : l'outil avec le même popup que PseudoRetrac.
   Version corrigée : utilise les vrais curseurs du dossier dark. C'est le seul EXE du dossier.
 - MODIFIER CURSEUR ROBLOX.cs : source C#.
+- GitHub : https://github.com/aznoham-coder/RobloxCursor/releases/latest
+  Asset : RobloxCursor.exe.
 
 IMPORTANT
 ---------
